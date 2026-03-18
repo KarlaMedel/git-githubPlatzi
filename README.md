@@ -1,6 +1,6 @@
 # Contenido de este repositorio
 
-Este repo cuenta con tres proyectos que usarás para tu curso de Git y Github.
+Este repo cuenta con 3 proyectos que usarás para tu curso de Git y Github. Esta es otra prueba
 
 Los proyectos son los siguientes:
 
