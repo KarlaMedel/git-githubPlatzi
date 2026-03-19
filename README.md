@@ -1,14 +1,21 @@
 # Contenido de este repositorio
 
-Este repo cuenta con 3 proyectos que usarás para tu curso de Git y Github. Esta es otra prueba
+Este repo cuenta con 3 proyectos que usarás para tu curso de Git y Github. 
 
 Los proyectos son los siguientes:
+
+```mermaid
+flowchart TD
+    A[Proyectos]
+    A -->|Contribuciones| B[Laptop]
+    A -->|HTML| C[iPhone]
+    A -->|CSS| D[fa:fa-car Car]
+```
+
 
 ## Contribuciones
 
 ¿Estás aquí para crear un Issue o un Pull Request? ¡Puedes agregar tu participación en nuesta lista de contribuidores! Ve a este documento y agrega tus datos por medio de un PR.
-
-este es un cambio desde  la rama: mau_dev blabla agrego más cosas desde local
 
 ## lista de ALIAS para usar en un .zshrc 
 ```
